@@ -1,1 +1,2 @@
-# EstructurasLinealesC
+# EstructurasLineales
+Proyecto Corregido
